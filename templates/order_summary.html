@@ -1,0 +1,17 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<div class="order-success text-center">
+    <div class="success-icon">✓</div>
+    <h1>Order Placed Successfully!</h1>
+    <p>Thank you for shopping with us. Your order ID is <strong>#{{ order.id }}</strong>.</p>
+    
+    <div class="order-details-card">
+        <h3>Summary</h3>
+        <p>Total Paid: <strong>₹{{ "{:,.2f}".format(order.total_amount) }}</strong></p>
+        <p>Date: {{ order.created_at.strftime('%B %d, %Y') }}</p>
+    </div>
+
+    <a href="{{ url_for('home') }}" class="btn btn-secondary">Back to Home</a>
+</div>
+{% endblock %}

@@ -1,0 +1,31 @@
+{% extends "layout.html" %}
+
+{% block content %}
+<section class="hero text-center">
+    <h1>Discover the Best in Tech</h1>
+    <p>Premium gadgets for your modern lifestyle.</p>
+</section>
+
+<div class="product-grid">
+    {% for product in products %}
+    <div class="product-card">
+        <div class="product-image">
+            {% if product.image_url %}
+                <img src="{{ url_for('static', filename=product.image_url) }}" alt="{{ product.name }}">
+            {% else %}
+                <div class="img-placeholder">{{ product.name[0] }}</div>
+            {% endif %}
+        </div>
+        <div class="product-info">
+            <h3>{{ product.name }}</h3>
+            <p class="price">₹{{ "{:,.2f}".format(product.price) }}</p>
+            <p class="desc">{{ product.description|truncate(80) }}</p>
+            <div class="actions">
+                <a href="{{ url_for('product_detail', product_id=product.id) }}" class="btn btn-secondary">View Details</a>
+                <a href="{{ url_for('add_to_cart', product_id=product.id) }}" class="btn btn-primary">Add to Cart</a>
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+</div>
+{% endblock %}

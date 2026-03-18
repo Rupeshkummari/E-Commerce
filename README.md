@@ -10,6 +10,20 @@ A clean, modern, and beginner-friendly e-commerce web application built with **P
 - **Premium UI**: Modern design using CSS variables, Google Fonts, and responsive layouts.
 - **Flash Messages**: Real-time feedback for user actions (e.g., "Item added to cart").
 
+## 📸 Product Showcase
+<table>
+  <tr>
+    <td><img src="static/img/smartphone.png" width="200"><br><b>Smartphone X</b></td>
+    <td><img src="static/img/laptop.png" width="200"><br><b>Pro Laptop</b></td>
+    <td><img src="static/img/headphones.png" width="200"><br><b>Wireless Headphones</b></td>
+  </tr>
+  <tr>
+    <td><img src="static/img/watch.png" width="200"><br><b>Smart Watch</b></td>
+    <td><img src="static/img/mouse.png" width="200"><br><b>Gaming Mouse</b></td>
+    <td></td>
+  </tr>
+</table>
+
 ## 🛠️ Technology Stack
 - **Backend**: Python Flask
 - **Database**: SQLite (SQLAlchemy ORM)

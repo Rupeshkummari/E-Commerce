@@ -10,6 +10,7 @@
     {% for product in products %}
     <div class="product-card">
         <div class="product-image">
+            <a href="{{ url_for('add_to_wishlist', product_id=product.id) }}" class="wishlist-icon" title="Add to Wishlist">❤</a>
             {% if product.image_url %}
                 <img src="{{ url_for('static', filename=product.image_url) }}" alt="{{ product.name }}">
             {% else %}

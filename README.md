@@ -24,6 +24,14 @@ A clean, modern, and beginner-friendly e-commerce web application built with **P
   </tr>
 </table>
 
+## 🖼️ App Screenshots
+
+### Home Page
+![Home Page](docs/screenshots/home.png)
+
+### Shopping Cart
+![Cart Page](docs/screenshots/cart.png)
+
 ## 🛠️ Technology Stack
 - **Backend**: Python Flask
 - **Database**: SQLite (SQLAlchemy ORM)
